@@ -14,7 +14,8 @@ title: Home
     <dt>When</dt><dd>{{ ed.date_text }}</dd>
     <dt>Where</dt><dd>{{ ed.host }}, {{ ed.venue }}</dd>
     <dt>Room</dt><dd>{{ ed.room }}</dd>
-    <dt>Cost</dt><dd>Free (low cost, no proceedings)</dd>
+    <dt>Registration</dt><dd>Free of charge</dd>
+    <dt>Organizers</dt><dd>{{ ed.organizers | join: ", " }}</dd>
   </dl>
   <p style="margin-top:1rem"><a class="button" href="{{ '/editions/2027/' | relative_url }}">Details and registration</a></p>
 </div>
@@ -23,13 +24,13 @@ title: Home
 
 In Chile, a *fonda* is the festive tent that pops up every September for the *Fiestas Patrias*: music, cueca, empanadas and a lot of people who don't usually meet, all under one roof. We liked the idea of a small, friendly gathering in that spirit.
 
-The name also follows a long tradition. Since 1970 the finite element community has met at the **Finite Element Circus** in the US Northeast, later at the **Finite Element Rodeo** in Texas and Louisiana, and since 2003 at the **European Finite Element Fair**. Each one is informal, short and cheap, and each puts new ideas ahead of polished results. [Read the history](history/).
+The format follows similar informal meetings such as the Finite Element Circus, the Finite Element Rodeo and the European Finite Element Fair. [Read the history](history/).
 
 ## How it works
 
 - **One day**, once a year, hosted by a different Chilean university when possible.
 - **Talks by students first.** Graduate and advanced undergraduate students are especially encouraged to speak.
 - **Short talks, strict clock.** New ideas and unfinished work are welcome.
-- **Low cost.** No registration fee, no proceedings.
+- **Free of charge.** No registration fee, no proceedings.
 
 [More about the format](about/)

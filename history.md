@@ -5,7 +5,7 @@ permalink: /history/
 ---
 # A short history of finite element gatherings
 
-The Finite Element Fonda is the newest member of a family of informal meetings that have brought the finite element community together for more than fifty years.
+The Finite Element Fonda is inspired by several informal meetings that have brought the finite element community together for more than fifty years.
 
 ## The Finite Element Circus (since 1970)
 
