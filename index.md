@@ -4,6 +4,7 @@ title: Home
 ---
 {% assign ed = site.data.editions | where: "year", 2027 | first %}
 <section class="hero">
+  <img class="hero-logo" src="{{ '/assets/img/logo.svg' | relative_url }}" alt="Finite Element Fonda logo: a triangulated copihue">
   <div class="kicker">First edition · {{ ed.date_text }}</div>
   <h1>Finite Element Fonda</h1>
   <p>A one-day, low-cost workshop on finite elements and numerical analysis of PDEs, held in Chile. The Fonda is a place for students to give talks, for young and senior researchers to meet, and for the Chilean numerical analysis community to get together once a year.</p>
