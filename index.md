@@ -22,7 +22,7 @@ title: Home
 
 ## Why a "Fonda"?
 
-In Chile, a *fonda* is the festive tent that pops up every September for the *Fiestas Patrias*: music, cueca, empanadas and a lot of people who don't usually meet, all under one roof. We liked the idea of a small, friendly gathering in that spirit.
+In Chile, a *fonda* is a simple, welcoming place where people sit at the same table, share a meal and talk. That is the spirit of this meeting: an informal, one-day gathering with no fees and no formalities, where students and researchers working on finite elements can present their ideas and get to know each other.
 
 The format follows similar informal meetings such as the Finite Element Circus, the Finite Element Rodeo and the European Finite Element Fair. [Read the history](history/).
 
