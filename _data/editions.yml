@@ -1,0 +1,15 @@
+# One entry per edition. Add a new one each year and create editions/<year>.md
+- year: 2027
+  number: 1
+  date: 2027-04-30
+  date_text: "Friday, 30 April 2027"
+  host: "Universidad Técnica Federico Santa María (USM)"
+  venue: "Campus San Joaquín, Santiago, Chile"
+  room: "TBA"
+  schedule: "TBA"
+  registration_url: ""   # paste the Google Form link here when it opens
+  registration_status: "Registration opens soon"
+  organizers:
+    - Enrique Otárola (USM)
+    - Patrick Vega
+    - Manuel Sánchez

@@ -1,0 +1,9 @@
+title: Finite Element Fonda
+description: A one-day, low-cost workshop on finite elements and numerical analysis in Chile, where students give the talks.
+url: ""
+baseurl: "/finite-element-fonda"
+lang: en
+next_edition: "2027"
+contact_email: "TBA"
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
